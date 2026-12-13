@@ -7,9 +7,9 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/fetch-dark.svg?v=67a58447">
-  <source media="(prefers-color-scheme: light)" srcset="assets/fetch-light.svg?v=212c4517">
-  <img alt="Terminal card for dileesh@bengaluru. role: software engineer, stack: go · typescript · python, db: postgresql, front: react · next.js, now: go-calc web front end, site: dileeshrahul.dev. 7,956 contributions in the last 12 months." src="assets/fetch-dark.svg?v=67a58447" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/fetch-dark.svg?v=8839622e">
+  <source media="(prefers-color-scheme: light)" srcset="assets/fetch-light.svg?v=0d5481fb">
+  <img alt="Terminal card for dileesh@bengaluru. role: software engineer, stack: go · typescript · python, db: postgresql, front: react · next.js, now: go-calc web front end, site: dileeshrahul.dev. 8,068 contributions in the last 12 months." src="assets/fetch-dark.svg?v=8839622e" width="100%">
 </picture>
 
 Hi, I'm Dileesh, a software engineer in Bengaluru.
